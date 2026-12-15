@@ -1,0 +1,18 @@
+# Lumora
+
+> India's AI-powered online learning platform. Live classes, recorded lectures, mock tests and a 24/7 AI doubt solver for NEET, JEE, CBSE, SSLC and PUC.
+
+Main website: https://lumora.example
+
+## Key pages
+
+- [Programs](https://lumora.example/programs): all courses and programs
+- [About](https://lumora.example/about): about Lumora
+- [Blog](https://lumora.example/blog): study tips and course guides
+- [Contact](https://lumora.example/contact): contact the team
+- [Support](https://lumora.example/support): help and support
+- [How it works](https://lumora.example/how-it-works): how Lumora works
+
+## Contact
+
+- Email: contact@lumora.example
